@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -36,6 +36,17 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
+-   [`46e634e`](https://github.com/stdlib-js/stdlib/commit/46e634e67528f6fd97eacf8556e8e933f1ebb692) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/cdf` [(#17119)](https://github.com/stdlib-js/stdlib/pull/17119) _(by Kartik)_
+-   [`5f0ad4d`](https://github.com/stdlib-js/stdlib/commit/5f0ad4d8fbc0339f6b088544b3d987c6ed916359) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/entropy` [(#17120)](https://github.com/stdlib-js/stdlib/pull/17120) _(by Kartik)_
+-   [`a978b10`](https://github.com/stdlib-js/stdlib/commit/a978b105a7965ef7d7c9a6295f396ea1e083e2eb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/quantile` [(#17122)](https://github.com/stdlib-js/stdlib/pull/17122) _(by Kartik)_
+-   [`efc1f43`](https://github.com/stdlib-js/stdlib/commit/efc1f435864860994db5293d54d2c5b6762c6879) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mgf` [(#17121)](https://github.com/stdlib-js/stdlib/pull/17121) _(by Kartik)_
+-   [`44d1154`](https://github.com/stdlib-js/stdlib/commit/44d11547ce7b1ee15930ab469e508fb2b7f32c51) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/kurtosis` [(#17090)](https://github.com/stdlib-js/stdlib/pull/17090) _(by Kartik)_
+-   [`343d077`](https://github.com/stdlib-js/stdlib/commit/343d07745df9fd08b45af2e5328cee1ec0e860b9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/skewness` [(#17089)](https://github.com/stdlib-js/stdlib/pull/17089) _(by Kartik)_
+-   [`93f2fc0`](https://github.com/stdlib-js/stdlib/commit/93f2fc011b480367057524776d37cacc3548af2f) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/variance` [(#17088)](https://github.com/stdlib-js/stdlib/pull/17088) _(by Kartik)_
+-   [`6ec94fe`](https://github.com/stdlib-js/stdlib/commit/6ec94feb26caf9c775c4e37f730faf628b5197b5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/median` [(#17087)](https://github.com/stdlib-js/stdlib/pull/17087) _(by Kartik)_
+-   [`1be9af7`](https://github.com/stdlib-js/stdlib/commit/1be9af769b3d08af1bc33cb10708382b7e338155) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mean` [(#16601)](https://github.com/stdlib-js/stdlib/pull/16601) _(by Sharman1661)_
+-   [`702d988`](https://github.com/stdlib-js/stdlib/commit/702d988946aa641f6e2ab9c00ce979901e119eab) - **refactor:** use `constants/float64/nan` in `stats/base/dists/binomial/mode` [(#16606)](https://github.com/stdlib-js/stdlib/pull/16606) _(by Sharman1661)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`b7ad899`](https://github.com/stdlib-js/stdlib/commit/b7ad8998c9f914b92976cf5c4cdc860572bd87dd) - **chore:** clean-up [(#16437)](https://github.com/stdlib-js/stdlib/pull/16437) _(by Philipp Burckhardt)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
@@ -75,13 +86,15 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
+-   Kartik
 -   Om-A-osc
 -   Philipp Burckhardt
 -   Prashant Kumar Yadav
+-   Sharman1661
 -   Vishal Gaikwad
 -   anee3
 
